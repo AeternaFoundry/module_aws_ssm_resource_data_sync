@@ -35,7 +35,7 @@ EOT
         v.s3_destination.destination_data_sharing == null || (v.s3_destination.destination_data_sharing.destination_data_sharing_type == null || (contains(["Organization"], v.s3_destination.destination_data_sharing.destination_data_sharing_type)))
       )
     ])
-    error_message = "must be one of: Organization"
+    error_message = "must be one of: \"Organization\""
   }
   # Note: 3 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
